@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "preview": "python -m http.server 8000 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "node-html-parser": "^7.0.1",
+    "tailwindcss": "^3.4.17"
+  }
+}
